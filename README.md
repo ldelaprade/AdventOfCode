@@ -1,4 +1,4 @@
-
+Solving puzzles from: https://adventofcode.com/
 
 In the VS Code terminal, from the current folder, create and activate a virtual environment:
 
