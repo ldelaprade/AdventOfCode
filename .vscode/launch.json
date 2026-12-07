@@ -11,6 +11,15 @@
             "program": "${file}",
             "console": "integratedTerminal"
         },
-
+        {
+            "name": "Python Unit Test: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "args": ["-v", "${relativeFile}"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }   
     ]
 }
