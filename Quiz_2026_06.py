@@ -62,26 +62,26 @@ class NodesMap:
         print("Central node placed at:", (center, center))
 
         current_coordinates = (center, center)
-        # while self._nodes:
-        #     node = self._nodes_coordinates[current_coordinates]
-        #     print("Current node:", node, "at coordinates:", current_coordinates)
-        #     above_coordinates = (current_coordinates[0], current_coordinates[1] - 1)
-        #     print("Current node:", node, "at coordinates:", current_coordinates)
-        #     print("Above coordinates:", above_coordinates)
+        while self._nodes:
+            node = self._nodes_coordinates[current_coordinates]
+            print("Current node:", node, "at coordinates:", current_coordinates)
+            above_coordinates = (current_coordinates[0], current_coordinates[1] - 1)
+            print("Current node:", node, "at coordinates:", current_coordinates)
+            print("Above coordinates:", above_coordinates)
 
-        #     north_coordinates = (above_coordinates[0], above_coordinates[1] - 1)
-        #     east_coordinates = (above_coordinates[0] + 1, above_coordinates[1])
-        #     south_coordinates = (above_coordinates[0], above_coordinates[1] + 1)
-        #     west_coordinates = (above_coordinates[0] - 1, above_coordinates[1])
+            north_coordinates = (above_coordinates[0], above_coordinates[1] - 1)
+            east_coordinates = (above_coordinates[0] + 1, above_coordinates[1])
+            south_coordinates = (above_coordinates[0], above_coordinates[1] + 1)
+            west_coordinates = (above_coordinates[0] - 1, above_coordinates[1])
 
-        #     surroundings = {
-        #         "north": self._nodes_coordinates.get(north_coordinates),
-        #         "east": self._nodes_coordinates.get(east_coordinates),
-        #         "south": self._nodes_coordinates.get(south_coordinates),
-        #         "west": self._nodes_coordinates.get(west_coordinates)
-        #     }
+            surroundings = {
+                "north": self._nodes_coordinates.get(north_coordinates),
+                "east": self._nodes_coordinates.get(east_coordinates),
+                "south": self._nodes_coordinates.get(south_coordinates),
+                "west": self._nodes_coordinates.get(west_coordinates)
+            }
 
-        #     node = self.find_matching_node_for_north_of(node, above_coordinates, surroundings)
+            node = self.find_matching_node_for_north_of(node, above_coordinates, surroundings)
                 
 
     def find_matching_node_for_north_of(self, node, above_coordinates, surroundings_constraints):
